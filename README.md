@@ -2,8 +2,7 @@
 
 An interactive Streamlit app analysing hourly Capital Bikeshare rentals in Washington D.C. (2011–2012).
 
-**Live app:** https://YOUR-APP.streamlit.app  <!-- replace after deploying -->
-
+**Live app:** (https://bikes-sharing-app-app-cd5h5gzkzlkpgzfzpakdr6.streamlit.app/)
 ## What the app shows
 - **KPIs:** total rentals, average rentals per hour, busiest hour, casual-rider share.
 - **Charts:** hourly demand on working vs. non-working days, casual vs. registered riders by hour,
